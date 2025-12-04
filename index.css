@@ -1,0 +1,268 @@
+body {
+    display: block;
+    width: 600px;
+    margin: auto auto;
+    padding: 0;
+    font-family: "Smythe", "Verdana", "system-ui";
+    font-size: 16px;
+    letter-spacing: 0%;
+}
+
+
+/* typography */
+h1 {
+    margin: 0 0 0 46px;
+    padding: 0;
+    font-size: 40px;
+    font-weight: 400;
+    color: white;
+}
+
+.h1-subtext {
+    margin: 4px 0 0 46px;
+    padding: 0;
+    font-size: 22px;
+    color: white;
+}
+
+
+/* header */
+.banner {
+    margin: 0;
+    padding-top: 46px;
+    display: block;
+    background-image: url("./images/bg-img.png");
+    width: 600px;
+    height: 121px;
+}
+
+
+/* menu section */
+#menu-section {
+    margin: 0 0 0 0;
+    padding: 22px 0 0 0;
+}
+
+.item {
+    margin: 45px 0 0 0;
+    padding: 0;
+    display: flex;
+}
+
+.item-emoji {
+    margin: 0 30px 0 46px;
+    padding: 0;
+    font-size: 78px;
+    line-height: 78px;
+    letter-spacing: -2%;
+    opacity: 72%;
+}
+
+/* menu description */
+.description {
+    margin: 0;
+    padding: 0;
+    width: 358px;
+}
+
+.name {
+    margin: 0;
+    padding: 0;
+    font-size: 28px;
+    line-height: 17px;
+}
+
+.ingredients {
+    margin: 8px 0 0 0;
+    padding: 0;
+    line-height: 24px;
+    color: #8B8B8B;
+}
+
+.price {
+    margin: 8px 0 45px 0;
+    padding: 0;
+    font-size: 20px;
+    line-height: 24px;
+}
+/* *****menu description***** */
+
+.item-btn {
+    margin: 0;
+    padding: 0px 0 2px 1px;
+    font-family: Inter;
+    font-weight: 200;
+    color: #3C3C3C;
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    border: 1.5px solid #DEDEDE;
+    background-color: white;
+    font-size: 32px;
+}
+
+.item-break {
+  border-top: 1px solid #D2D2D2;
+  width: 504px;
+}
+/********* menu section *********/
+
+
+/* order section */
+#order-section {
+    margin: 45px auto 0 auto;
+    padding: 0;
+    width: 508px;
+    /* visibility: hidden; */
+}
+
+.order-title {
+    margin: 0 0 64px 0;
+    padding: 0;
+    font-size: 28px;
+    line-height: 17px;
+    text-align: center;
+}
+
+/* order list */
+#order-list {
+    margin: 0;
+    padding: 0;
+}
+
+.order-item {
+    margin: 0 0 10px 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+}
+
+.order-name {
+    margin: 0 13px 0 0;
+    padding: 0;
+    font-size: 28px;
+    line-height: 17px;
+}
+
+.remove-btn {
+    all: unset;
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+    line-height: 24px;
+    color: #BBBBBB;
+}
+
+.order-price {
+    margin: 0;
+    padding: 0;
+    margin-left: auto;
+}
+/* *******order list****** */
+
+.order-break {
+    margin: 20px 0 14px 0;
+    padding: 0;
+    border-top: 2px solid #393333;
+    width: 504px;
+}
+
+/* order total */
+.order-total-text {
+    line-height: 24px;
+}
+/* ******order total******* */
+
+#complete-order-btn {
+    margin: 53px 0 53px 0;
+    padding: 0;
+    font-size: 16px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #16DB99;
+    color: white;
+    border: none;
+    width: 508px;
+    height: 60px;
+}
+/******** order section ********/
+
+
+/* form */
+.form-title {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 45px;
+    padding: 0;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 30px;
+}
+
+#form-popup {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    width: 524px;
+    height: 542px;
+    padding: 47px 25px 30px 25px;
+    text-align: center;
+    border-radius: 3.89px;
+    background-color: white;
+    box-shadow: 5px  5px  255px   rgba(0, 0, 0, 0.5);
+    /*          ➡️    ⬇️   blur    color */
+    display: none;
+}
+
+input[type="text"]{
+    width: 475px;
+    height: 70px;
+    padding: 15px 0 15px 25px;
+    margin-bottom: 23px;
+    border: 1.3px solid #757575;
+    border-radius: 3.89px;
+    box-sizing: border-box; /* Include padding and border in the element's total width and height */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    line-height: 30px;
+}
+
+#pay-btn {
+    display: block;
+    text-align: center;
+    margin: 23px auto 0 auto;
+    width: 475px;
+    height: 70px;
+    border-radius: 3.89px;
+    border: none;
+    background-color: #16DB99;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+}
+/*********** form ***********/
+
+
+/* ALT content for order section */
+.farewell-div {
+    background-color: #ECFDF5;
+    width: 504px;
+    height: 120px;
+    margin-bottom: 252px;
+    display: flex;
+    justify-content: center;
+}
+.farewell-text {
+    color: #065F46;
+    font-size: 34px;
+}
+/* ALT content for order section */
+
+
+/* utility */
+.invisible {
+    visibility: hidden;
+}
